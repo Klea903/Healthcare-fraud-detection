@@ -117,7 +117,7 @@ anomaly_scores = iso_forest.score_samples(X)
 # Convert to binary (1 = fraud, 0 = normal)
 fraud_predictions = (predictions == -1).astype(int)
 
-# Create provider_features DataFrame with original info
+# Create provider_features DataFrame with original info - MOVED BEFORE ASSIGNMENTS
 provider_features = df.copy()
 
 # Assign predictions and scores
