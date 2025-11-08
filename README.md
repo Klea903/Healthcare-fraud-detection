@@ -1,23 +1,37 @@
-# Healthcare Fraud Detection
+# Healthcare Fraud Detection Project
 
-Machine learning project to detect fraudulent healthcare providers using anomaly detection.
+A machine learning-based system to detect fraudulent healthcare providers.
 
-## Features
-- Isolation Forest algorithm for unsupervised fraud detection
-- Analysis of 100,000 healthcare provider records
-- Identification of top 10% suspicious providers
-- Feature importance analysis
+## Quick Start with Docker
 
-## Technologies
-- Python
-- Pandas
-- Scikit-learn
-
-## Usage
 ```bash
-python fraud_detection.py
+docker-compose up --build
 ```
 
-## Results
-- Detects anomalous patterns in provider billing
-- Outputs results to CSV files for further investigation
+Access at: http://localhost:3000
+
+## Local Development
+
+Backend:
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Frontend:
+```bash
+cd frontend
+npm install
+npm start
+```
+
+## Features
+- Upload CSV training data
+- Train fraud detection model
+- Predict fraud risk for providers
+- Interactive web interface
+
+## Technologies
+- Backend: Flask, Scikit-learn, Pandas
+- Frontend: React
+- Deployment: Docker
