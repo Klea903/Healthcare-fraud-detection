@@ -1,4 +1,4 @@
-nano frontend/src/App.jsimport React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
 
@@ -364,20 +364,3 @@ function App() {
     </div>
   );
 }
-
-export default App;import React, { useState } from 'react';
-import axios from 'axios';
-import './App.css';
-
-function App() {
-  const [message, setMessage] = useState('');
-
-  return (
-    <div className="App">
-      <h1>Healthcare Fraud Detection</h1>
-      <p>⚠️ Replace this file with the full App.js from artifacts</p>
-    </div>
-  );
-}
-
-export default App;
